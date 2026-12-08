@@ -3,6 +3,10 @@
 C++17 engine libraries for music-driven graphics and small local-multiplayer
 games, built on [Magnum](https://magnum.graphics), ImGui and libsoundio.
 
+> **Status: legacy.** vibe is finished and no longer actively developed. It is
+> kept here as a working reference: it builds and its tests pass at the last tag,
+> but issues and pull requests may not get a response.
+
 | Library | Target | What it does |
 |---|---|---|
 | `engine/common` | `Vibe::Common` | logging, errors, Armadillo typedefs |

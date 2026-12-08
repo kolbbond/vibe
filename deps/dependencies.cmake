@@ -4,8 +4,9 @@
 set(OPENBLAS_URL "https://github.com/OpenMathLib/OpenBLAS/archive/refs/tags/v0.3.29.zip")
 set(OPENBLAS_SHA256 "80c09ba570592176212a519434787c6e39b390c36502b2aa0d1975484a12a42e")
 
-set(ARMADILLO_URL "https://gitlab.com/conradsnicta/armadillo-code/-/archive/15.0.1/armadillo-code-15.0.1.tar.gz")
-set(ARMADILLO_SHA256 "1e9925e3774691e690cef735a012ff3d8012c61f37dc60f920ce5f9276ff7b3f")
+# the official release tarball: the GitLab repo dropped its tags, so its tag archives 404
+set(ARMADILLO_URL "https://downloads.sourceforge.net/project/arma/armadillo-15.0.1.tar.xz")
+set(ARMADILLO_SHA256 "f520a0d50bbafccd7b9e793321cd7ffed374695c2e38bbdfd428841745e04c37")
 
 set(SUPERLU_URL "https://github.com/xiaoyeli/superlu/archive/refs/tags/v7.0.0.zip")
 set(SUPERLU_SHA256 "821576e97c5442f2e863b47d81a4392b705268714528bf7c356b371fa5e62324")
@@ -29,19 +30,8 @@ set(MAGNUMPLUGINS_SHA256 "8c6977a2efe982e7b008b1597f0e152f8ae732ee9b1172b8fb482e
 set(MAGNUMINTEGRATION_URL "https://github.com/mosra/magnum-integration/archive/4a3733e1473c4b53688d044cd1ba26b50154388e.zip")
 set(MAGNUMINTEGRATION_SHA256 "eabef36d7698a383e8221bb5832b496ce7008bc3d53f2ecf605261fdfda0a754")
 
-# ImGui stack
-set(IMGUI_URL "https://github.com/ocornut/imgui/archive/refs/tags/v1.91.9.zip")
-set(IMGUI_SHA256 "873e28fb4b6327e57c318ce2263d4e530338e25a417b2ff0a8d14dda918ea994")
-
-set(IMPLOT_URL "https://github.com/epezent/implot/archive/3da8bd34299965d3b0ab124df743fe3e076fa222.zip")
-set(IMPLOT_SHA256 "873e28fb4b6327e57c318ce2263d4e530338e25a417b2ff0a8d14dda918ea994")
-
-set(IMPLOT3D_URL "https://github.com/brenocq/implot3d/archive/743cf425d74568986e4a16dd0ca9e021f0cdfb34.zip")
-set(IMPLOT3D_SHA256 "873e28fb4b6327e57c318ce2263d4e530338e25a417b2ff0a8d14dda918ea994")
-
-# SMG (Simple Magnum GUI)
-set(SMG_URL "https://github.com/kolbbond/simple-magnum-gui/archive/e7c47fc1b2aba58d9b5f1a148351cc09b2fb7e67.zip")
-set(SMG_SHA256 "8112ee15fbb97601e50e37719ea53252c1d9f0093a952906970f7dbff4bec740")
+# ImGui, ImPlot, ImPlot3D and simple-magnum-gui are not downloaded: they build from the
+# external/simple-magnum-gui submodule (deps/cmake/BuildSMG.cmake)
 
 # Python bindings
 set(PYBIND11_URL "https://github.com/pybind/pybind11/archive/refs/tags/v3.0.0rc3.zip")
