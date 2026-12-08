@@ -4,8 +4,9 @@
 set(OPENBLAS_URL "https://github.com/OpenMathLib/OpenBLAS/archive/refs/tags/v0.3.29.zip")
 set(OPENBLAS_SHA256 "80c09ba570592176212a519434787c6e39b390c36502b2aa0d1975484a12a42e")
 
-set(ARMADILLO_URL "https://gitlab.com/conradsnicta/armadillo-code/-/archive/15.0.1/armadillo-code-15.0.1.tar.gz")
-set(ARMADILLO_SHA256 "1e9925e3774691e690cef735a012ff3d8012c61f37dc60f920ce5f9276ff7b3f")
+# the official release tarball: the GitLab repo dropped its tags, so its tag archives 404
+set(ARMADILLO_URL "https://downloads.sourceforge.net/project/arma/armadillo-15.0.1.tar.xz")
+set(ARMADILLO_SHA256 "f520a0d50bbafccd7b9e793321cd7ffed374695c2e38bbdfd428841745e04c37")
 
 set(SUPERLU_URL "https://github.com/xiaoyeli/superlu/archive/refs/tags/v7.0.0.zip")
 set(SUPERLU_SHA256 "821576e97c5442f2e863b47d81a4392b705268714528bf7c356b371fa5e62324")
